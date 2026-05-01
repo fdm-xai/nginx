@@ -1674,3 +1674,10 @@ ngx_unload_module(void *data)
 }
 
 #endif
+
+static void
+hello_world(void)
+{
+    printf("hello world\n");
+}
+
